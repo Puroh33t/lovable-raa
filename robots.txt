@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kothashur-puroheet-6889s-projects.vercel.app/sitemap.xml
